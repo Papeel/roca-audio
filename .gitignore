@@ -1,0 +1,6 @@
+/target
+
+# Agent skills (installed locally, do not commit)
+.agents/
+skills-lock.json
+
